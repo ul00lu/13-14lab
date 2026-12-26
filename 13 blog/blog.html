@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Мой блог</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/blog" class="active">Блог</a>
+  </nav>
+
+  <main>
+    <h1>Мой блог</h1>
+
+    <form action="/blog" method="post">
+      <label for="message">Новая запись</label>
+      <div class="row">
+        <input type="text" name="message" id="message" placeholder="Что нового?" autocomplete="off" required>
+        <button type="submit">Добавить запись</button>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="delay" {{checked}}>
+        Задержка 5 секунд (эксперимент)
+      </label>
+    </form>
+
+    <h2>Всего записей: {{count}}</h2>
+      {{records}}
+  </main>
+</body>
+</html>

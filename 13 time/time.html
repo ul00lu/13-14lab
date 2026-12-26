@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Текущее время</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav>
+    <a href="/time" class="active">Время</a>
+  </nav>
+
+  <main>
+    <h1>Текущее время</h1>
+
+    <p class="clock">{{time}}</p>
+    <p class="date">{{date}}<br>{{timezone}}</p>
+
+    <form action="/time" method="get">
+      <label for="timezone">Часовой пояс</label>
+      <div class="row">
+        <select name="timezone" id="timezone">
+          {{options}}
+        </select>
+        <button type="submit">Обновить</button>
+      </div>
+      <label class="check">
+        <input type="checkbox" name="delay" {{checked}}>
+        Задержка 5 секунд (эксперимент)
+      </label>
+    </form>
+  </main>
+</body>
+</html>
